@@ -406,25 +406,6 @@ const LocateLeaflet = () => {
             </div>
           </div>
 
-          {/* Statistics Section */}
-          <div className={`stats-section ${isMapVisible ? 'animate-in delay-4' : ''}`}>
-            <div className="stat-card">
-              <div className="stat-number">8</div>
-              <div className="stat-label">Major Locations</div>
-            </div>
-            <div className="stat-card">
-              <div className="stat-number">78+</div>
-              <div className="stat-label">Properties Available</div>
-            </div>
-            <div className="stat-card">
-              <div className="stat-number">KES 8M+</div>
-              <div className="stat-label">Starting Price</div>
-            </div>
-            <div className="stat-card">
-              <div className="stat-number">100%</div>
-              <div className="stat-label">Quality Assured</div>
-            </div>
-          </div>
         </div>
       </div>
     </section>

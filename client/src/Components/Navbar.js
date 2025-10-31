@@ -219,48 +219,45 @@ const Navbar = () => {
             }}
           >
             <div className="space-y-8">
-              <h2 className="text-6xl md:text-7xl lg:text-8xl font-light text-white leading-tight">
-                Rentals
-              </h2>
-              <h2 className="text-6xl md:text-7xl lg:text-8xl font-light text-white leading-tight">
-                Sales
-              </h2>
-              <h2 className="text-6xl md:text-7xl lg:text-8xl font-light text-white leading-tight">
-                Services
-              </h2>
+              <a href="/rentals" className="group block overflow-hidden">
+                <div className="relative inline-block">
+                  <h2 className="text-6xl md:text-7xl lg:text-8xl font-light text-white leading-tight transition-transform duration-500 group-hover:translate-x-4">
+                    Rentals
+                  </h2>
+                  <div className="absolute bottom-0 left-0 w-0 h-[2px] bg-white transition-all duration-500 group-hover:w-full"></div>
+                </div>
+              </a>
+              <a href="/sales" className="group block overflow-hidden">
+                <div className="relative inline-block">
+                  <h2 className="text-6xl md:text-7xl lg:text-8xl font-light text-white leading-tight transition-transform duration-500 group-hover:translate-x-4">
+                    Sales
+                  </h2>
+                  <div className="absolute bottom-0 left-0 w-0 h-[2px] bg-white transition-all duration-500 group-hover:w-full"></div>
+                </div>
+              </a>
+              <a href="/services" className="group block overflow-hidden">
+                <div className="relative inline-block">
+                  <h2 className="text-6xl md:text-7xl lg:text-8xl font-light text-white leading-tight transition-transform duration-500 group-hover:translate-x-4">
+                    Services
+                  </h2>
+                  <div className="absolute bottom-0 left-0 w-0 h-[2px] bg-white transition-all duration-500 group-hover:w-full"></div>
+                </div>
+              </a>
             </div>
           </div>
 
-          {/* Center - Keyhole Design with Decorative Image */}
+          {/* Center - Circular Design with Decorative Image */}
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
             <div className="relative">
               {/* Outer Circle */}
               <div className="w-80 h-80 md:w-96 md:h-96 rounded-full border-2 border-white/20 flex items-center justify-center">
-                {/* Inner Keyhole Shape */}
-                <div className="relative w-64 h-64 md:w-80 md:h-80">
-                  {/* Circle part of keyhole */}
-                  <div className="absolute top-0 left-1/2 -translate-x-1/2 w-48 h-48 rounded-full overflow-hidden">
-                    <img
-                      src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                      alt="Mountain landscape"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  {/* Keyhole slot part */}
-                  <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-16 h-32 overflow-hidden"
-                    style={{
-                      clipPath: 'polygon(30% 0%, 70% 0%, 100% 100%, 0% 100%)'
-                    }}
-                  >
-                    <img
-                      src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                      alt="Mountain landscape"
-                      className="w-full h-full object-cover"
-                      style={{
-                        objectPosition: 'center 60%'
-                      }}
-                    />
-                  </div>
+                {/* Inner Circle with Image */}
+                <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden">
+                  <img
+                    src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Mountain landscape"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
               </div>
             </div>
@@ -295,26 +292,30 @@ const Navbar = () => {
 
           {/* Bottom Center - About & Contacts Links */}
           <div
-            className="absolute bottom-16 left-1/2 -translate-x-1/2 z-10"
+            className="absolute bottom-16 left-0 right-0 z-10 flex justify-center"
             style={{
               animation: isMenuOpen
                 ? 'fadeInUp 1s ease-out 0.5s both'
                 : 'none',
             }}
           >
-            <div className="flex items-center space-x-4 text-white">
-              <a
-                href="/about"
-                className="text-2xl md:text-3xl font-light hover:text-white/70 transition-colors duration-300"
-              >
-                About us
+            <div className="flex items-center justify-center space-x-4 text-white">
+              <a href="/about" className="group">
+                <div className="relative inline-block">
+                  <span className="text-2xl md:text-3xl font-light transition-transform duration-500 group-hover:translate-x-1">
+                    About us
+                  </span>
+                  <div className="absolute bottom-0 left-0 w-0 h-[1px] bg-white transition-all duration-500 group-hover:w-full"></div>
+                </div>
               </a>
               <span className="text-2xl md:text-3xl font-light text-white/50">·</span>
-              <a
-                href="/contacts"
-                className="text-2xl md:text-3xl font-light hover:text-white/70 transition-colors duration-300"
-              >
-                Contacts
+              <a href="/contacts" className="group">
+                <div className="relative inline-block">
+                  <span className="text-2xl md:text-3xl font-light transition-transform duration-500 group-hover:translate-x-1">
+                    Contacts
+                  </span>
+                  <div className="absolute bottom-0 left-0 w-0 h-[1px] bg-white transition-all duration-500 group-hover:w-full"></div>
+                </div>
               </a>
             </div>
           </div>
